@@ -11,6 +11,7 @@ PS: Veja todas as tecnologias cloud que usamos [aqui](https://github.com/ygortes
 ### Gerenciamento de Times
 
 Neste serviço utilizamos o DynamoDb da AWS como repositório dos dados. Possui uma API para realizar a consulta de armazenamento das informações relacionadas aos clubes de futebol.
+
 [Documentação da API](https://github.com/ygortesteglobo/teams/wiki/API-de-consulta-e-armazenamento-de-clubes)
 
 ### Autenticação
