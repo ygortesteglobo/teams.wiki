@@ -24,4 +24,4 @@ PS: Não sou especialista em segurança, apenas estudei um pouco de criptografia
 
 ### Autorização
 
-A autorização é algo que não tive tempo para fazer algo legal, então, apesar de existir como serviço ele diz que todo mundo tem acesso a tudo.
+A autorização é o serviço que não tive tempo para fazer algo legal, então, apesar de existir como serviço ele diz que todo mundo tem acesso a tudo.
