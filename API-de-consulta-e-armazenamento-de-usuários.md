@@ -1,3 +1,5 @@
+Para utilizar a API utilize o host: http://globo-env-01.us-east-1.elasticbeanstalk.com
+
 ## Cadastro de um usuário
 
 #### Request
