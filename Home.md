@@ -6,6 +6,8 @@ Este projeto tem por objetivo realizar o cadastro de times de futebol. O serviç
 2. **Autenticação**: Permite garantir a identidade dos usuários que utilizarão o serviço.
 3. **Autorização**: Realiza o controle de acesso dos usuários
 
+PS: Veja todas as tecnologias cloud que usamos [aqui](https://aws.amazon.com/pt/ec2/)
+
 ### Gerenciamento de Times
 
 Neste serviço utilizamos o DynamoDb da AWS como repositório dos dados. Possui uma API para realizar a consulta de armazenamento das informações relacionadas aos clubes de futebol.
