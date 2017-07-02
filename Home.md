@@ -15,7 +15,7 @@ Para maiores informações da API clique [aqui](https://github.com/ygortesteglob
 
 A autenticação armazena os dados em memória. A senha armazenada é criptografada utilizando o algoritmo HMAC (RFC 2104) utilizando a função de hash SHA-1. Também expõe a funcionalidade de geração de token com base no usuário e senha que será utilizada nas requisições ao serviço de Gerenciamento de Times.
 
-Para maiores informações da API clique [aqui](https://github.com/ygortesteglobo/teams/wiki/users-api)
+Para maiores informações da API clique [aqui](https://github.com/ygortesteglobo/teams/wiki/API-de-consulta-e-armazenamento-de-clubes)
 
 PS: Não sou especialista em segurança, apenas estudei um pouco de criptografia para utilizar nesse teste. É bem interessante.
 
