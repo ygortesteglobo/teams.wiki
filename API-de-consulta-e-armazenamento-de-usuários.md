@@ -24,10 +24,10 @@ Status Code:
 - 200: Registro criado/atualizado com sucesso
 
 
-## Consultando um clube
+## Consultando um usuário
 url: 
 ```
-GET http://{{host}}/api/users/{id}
+GET http://{{host}}/api/users/{email}
 ```
 headers:
 ```
@@ -37,11 +37,33 @@ headers:
 body:
 ```
 {
-  "id": "12345",
-  "name": "Clube de Regatas Flamengo",
-  "shortName": "Flamengo",
-  "image": "http://flamengo.com.br/image.jpg"
+    "email": "user@mail.com",
+    "password": "tz+B/XeMbFvDPJ2vR+RrUg==:7CZe21EEAg2wXRmo3gxwoslu9xUyoMGcMMQ/8lCG8nI="
 }
+```
+
+Status Code:
+- 200: Retornar o registro ou um objeto nulo
+
+## Consultando todos os usuários
+url: 
+```
+GET http://{{host}}/api/users
+```
+headers:
+```
+  content-type: application/json
+```
+#### Response
+body:
+```
+[
+    {
+        "email": "user@mail.com",
+        "password": "tz+B/XeMbFvDPJ2vR+RrUg==:7CZe21EEAg2wXRmo3gxwoslu9xUyoMGcMMQ/8lCG8nI=",
+        "tokenId": null
+    }
+]
 ```
 
 Status Code:
