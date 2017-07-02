@@ -3,7 +3,7 @@
 #### Request
 url: 
 ```
-PUT http://{{host}}/api/users
+PATCH http://{{host}}/api/users
 ```
 headers:
 ```
