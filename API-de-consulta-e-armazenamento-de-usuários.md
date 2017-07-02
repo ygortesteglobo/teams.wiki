@@ -68,3 +68,25 @@ body:
 
 Status Code:
 - 200: Retornar o registro ou um objeto nulo
+
+## Criação de token para um usuário
+
+#### Request
+url: 
+```
+POST http://{{host}}/api/users/authenticate?email=user@mail.com&password=my-password
+```
+headers:
+```
+  content-type: application/json
+```
+
+#### Response
+
+body:
+```
+{{token-value}}
+```
+
+Status Code:
+- 200: Registro criado/atualizado com sucesso
